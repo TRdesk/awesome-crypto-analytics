@@ -100,6 +100,7 @@ Filter the market fast — find setups without manually checking 500 coins.
 - **[Crypto Futures Screener — TRdesk](https://trdesk.com/screener)** — Multi-factor screener for perpetual futures. Filter by funding rate, open interest change, liquidation volume, RSI, and price action simultaneously. Results update in real time.
 - **[High Open Interest Coins — TRdesk](https://trdesk.com/screener/high-open-interest)** — Coins with abnormally high OI relative to market cap.
 - **[Liquidation Risk Screener — TRdesk](https://trdesk.com/screener/liquidation-risk)** — Coins approaching major liquidation clusters.
+- [VaultVision Hyperliquid Vault Scanner](https://vaultvision.tech/vaults/scanner) — Free read-only screener for live vault risk scores, drawdown, TVL, positions, flows, deposit status, entry context and alerts; no automated execution.
 - [CoinGlass Screener](https://www.coinglass.com/) — Decent, but fewer filter combinations.
 
 ---
