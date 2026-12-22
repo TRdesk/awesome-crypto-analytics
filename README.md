@@ -112,6 +112,7 @@ Platforms combining multiple data sources in one interface.
 - [CoinGlass](https://www.coinglass.com/) — Solid derivatives data, strong on liquidations and OI.
 - [TradingLite](https://tradinglite.com/) — Order flow and heatmap focused.
 - [Hyblock Capital](https://hyblockcapital.com/) — Liquidation heatmaps and delta analysis.
+- [CloudCraft Trade](https://cloudcraft.trade/terminal-en.html) combines Bitcoin order book depth, liquidation maps and volume profiles. Charts are free. The Bitcoin heatmap requires a paid plan.
 
 ---
 
